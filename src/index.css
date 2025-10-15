@@ -1,0 +1,197 @@
+/* ======== NUEVO DISEÑO ESTÉTICO ======== */
+
+/* Fondo general con degradado dinámico */
+body {
+  margin: 0;
+  font-family: "Poppins", "Roboto", sans-serif;
+  background: radial-gradient(circle at 20% 20%, #00b4d8, #03045e);
+  color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* ====== ENCABEZADO ====== */
+.title {
+  background: linear-gradient(90deg, #00b4d8, #90e0ef, #caf0f8);
+  color: #023e8a;
+  font-family: "Bungee", fantasy;
+  font-size: 48px;
+  letter-spacing: 2px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 180, 216, 0.5);
+  margin-bottom: 40px;
+}
+
+/* ====== BOTÓN CARGAR PERSONAJES ====== */
+.btn-search {
+  background-color: #06d6a0;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(6, 214, 160, 0.5);
+  font-size: 18px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-search:hover {
+  background-color: #ffffff;
+  color: #06d6a0;
+  border: 1px solid #06d6a0;
+}
+
+/* ====== TARJETAS DE PERSONAJES ====== */
+.container-characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding-bottom: 40px;
+}
+
+.character-container {
+  display: flex;
+  background: linear-gradient(180deg, #2a2a72, #009ffd);
+  margin: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.character-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.character-container img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px 0 0 10px;
+}
+
+.character-container div:last-child {
+  text-align: left;
+  padding: 15px;
+}
+
+.character-container h3 {
+  color: #ffd166;
+  margin: 10px 0;
+}
+
+.character-container h6 {
+  margin: 5px 0 10px 0;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.text-grey {
+  color: #a8dadc;
+}
+
+/* ====== BOTONES DE PAGINACIÓN ====== */
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.pagination button {
+  background-color: #118ab2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.pagination button:hover {
+  background-color: #06d6a0;
+}
+
+.pagination button:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+}
+
+/* ====== BOTÓN “REGRESAR AL INICIO” ====== */
+.back-home {
+  display: inline-block;
+  background-color: #ffd166;
+  color: #073b4c;
+  font-weight: bold;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin: 10px 0;
+}
+
+.back-home:hover {
+  background-color: #073b4c;
+  color: #ffd166;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .container-characters {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    font-size: 36px;
+  }
+}
+
+/* Contenedor horizontal para encabezado de sección */
+.characters-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap; /* permite que en pantallas pequeñas se acomoden verticalmente */
+  margin-bottom: 20px;
+  gap: 10px; /* espacio entre elementos */
+}
+
+/* Ajuste del título */
+.characters-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #ffd166;
+}
+
+/* Campo de búsqueda */
+.characters-header input[type="text"] {
+  flex: 1; /* ocupa el espacio disponible */
+  max-width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Botón "Regresar al inicio" */
+.characters-header .back-home {
+  margin: 0;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.img-home {
+  width: 100%;       /* ocupa todo el ancho disponible */
+  max-width: 400px;  /* nunca más grande de 400px */
+  height: auto;      /* mantiene proporción */
+  padding: 20px;     /* espacio alrededor */
+  margin: 0 auto;    /* centra la imagen */
+  display: block;    /* necesario para centrar con margin auto */
+  transition: all 0.3s ease; /* efecto suave si cambia de tamaño */
+}
